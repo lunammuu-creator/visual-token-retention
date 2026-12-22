@@ -6,6 +6,12 @@
 
 The reference implementation runs [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) with 32 frames, a full vision encoder, all three DeepStack injections and no retraining. It includes independent-question inference, fixed-mask controls and a reusable video KV prefix for serial questions.
 
+## Reproduce the measured B/D run on GB10
+
+[Hardware reproduction guide](gb10/README.en.md) · [中文复现指南](gb10/README.md) · [Vision graphs and preallocated KV](gb10/execution.py)
+
+On the original GB10 host, run `bash gb10/reproduce.sh check` to validate the inputs, `bash gb10/reproduce.sh smoke` for eight regression pairs or `bash gb10/reproduce.sh full` for all 540 pairs. Results include stage timings, accuracy, P95, paired intervals and comparisons to the archived outputs. The hardware runner and the general examples below have separate execution paths.
+
 ## Run a CPU example
 
 Use Python 3.10 or later and a compatible PyTorch installation. Run commands from the repository root.
@@ -87,11 +93,11 @@ Paired development data from Video-MME without subtitles, 180 videos and 540 que
 
 Releasing the last 12 layers changed **3 of 540** answers and reduced mean request time by **162.4 ms** compared with B. One correct answer became incorrect and two changed between wrong choices. In the separate selector comparison, replacing target selection with generic selection changed **27 of 540** answers, including 10 gains, 11 losses and 6 changes between wrong options. Similar net accuracy can conceal substantial differences in individual answers.
 
-Timing begins with decoded RGB frames in memory and ends with decoded answer text, using greedy generation of up to eight tokens. It excludes file decoding, model loading and warm-up. The measured runner used vision CUDA Graphs and preallocated KV buffers. The portable code here uses eager execution and a dynamic cache for independent requests. The table records earlier measurements and provides no latency guarantee for this implementation. This development panel does not establish equivalence or a state-of-the-art result.
+Timing begins with decoded RGB frames in memory and ends with decoded answer text, using greedy generation of up to eight tokens. It excludes file decoding, model loading and warm-up. The measured runner used vision CUDA Graphs and preallocated KV buffers. The portable video example uses eager execution and a dynamic cache for independent requests. The GB10 runner restores the measured execution path. The table records earlier measurements and provides no latency guarantee for this implementation. This development panel does not establish equivalence or a state-of-the-art result.
 
 ## Reproduction and scope
 
 - [Analysis instructions](analysis/README.md) explain the optional offline replay and figure generation. The analysis archive is supplied separately.
 - [Policy tests](tests/test_policy.py) compare the optimizer against exhaustive small cases. [Model tests](tests/test_qwen.py) compare a randomly initialized 36-layer miniature Qwen with Transformers, check all schedules and verify shared-prefix outputs against independent fixed-mask runs.
 - The reference stack used Python 3.12, PyTorch 2.12.1, torchvision 0.27.1 and Transformers 4.57.6. The runner uses model-specific APIs pinned to that Transformers version.
-- This repository contains source and aggregate measurements. Obtain model weights and benchmark media separately under their respective terms.
+- This repository includes source, frozen input manifests, output digests, the diagnostic probe and aggregate measurements. Obtain model weights and benchmark media separately under their respective terms.

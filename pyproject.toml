@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Spatial coverage and depth-dependent visual token retention for video question answering"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["torch>=2.5"]
+dependencies = ["torch>=2.5", "numpy>=1.26"]
 
 [project.optional-dependencies]
 qwen = ["transformers==4.57.6", "torchvision", "numpy>=1.26", "Pillow"]
@@ -16,7 +16,10 @@ video = ["decord==0.6.0"]
 analysis = ["numpy>=1.26", "matplotlib>=3.8"]
 
 [tool.setuptools]
-packages = ["vtr"]
+packages = ["vtr", "gb10"]
+
+[tool.setuptools.package-data]
+gb10 = ["assets/*.json", "assets/probe3.npz", "requirements.txt"]
 
 [tool.ruff]
 line-length = 100

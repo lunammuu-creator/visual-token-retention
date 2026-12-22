@@ -1,0 +1,12 @@
+# The hardware run used Python 3.12.3 and an ARM64 CUDA 13.0 build.
+# Keep the existing matching torch and torchvision installation on GB10.
+torch==2.12.1+cu130
+torchvision==0.27.1+cu130
+transformers==4.57.6
+accelerate==1.11.0
+numpy==2.4.6
+tokenizers==0.22.2
+safetensors==0.8.0
+pillow==12.2.0
+huggingface-hub==0.36.2
+pyarrow==19.0.1

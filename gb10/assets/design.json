@@ -1,0 +1,10319 @@
+{
+  "seed": 20261217540,
+  "samples": [
+    {
+      "id": 801134,
+      "qid": "379-1",
+      "duration": "medium",
+      "video_id": "BxrolAZXZFg",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802175,
+      "qid": "726-1",
+      "duration": "long",
+      "video_id": "UyaKyS2wTQk",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800570,
+      "qid": "191-1",
+      "duration": "short",
+      "video_id": "vQTQJ1Mlzqo",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800695,
+      "qid": "232-3",
+      "duration": "short",
+      "video_id": "zPx3EibuO_w",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802125,
+      "qid": "709-2",
+      "duration": "long",
+      "video_id": "XRQ2L8BaI1A",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801643,
+      "qid": "548-3",
+      "duration": "medium",
+      "video_id": "-fbRaGwfqRw",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802193,
+      "qid": "732-1",
+      "duration": "long",
+      "video_id": "xvQOEdwAgj0",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800231,
+      "qid": "078-1",
+      "duration": "short",
+      "video_id": "SnOc5W0PgVE",
+      "domain": "Knowledge",
+      "task": "Spatial Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800957,
+      "qid": "320-1",
+      "duration": "medium",
+      "video_id": "z2APU5ob9Og",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        44,
+        44
+      ]
+    },
+    {
+      "id": 800499,
+      "qid": "167-2",
+      "duration": "short",
+      "video_id": "913JhnW28U4",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801783,
+      "qid": "595-2",
+      "duration": "medium",
+      "video_id": "cVIfe0Gxa64",
+      "domain": "Multilingual",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802584,
+      "qid": "862-2",
+      "duration": "long",
+      "video_id": "uzyYKAPcfmE",
+      "domain": "Life Record",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801372,
+      "qid": "458-2",
+      "duration": "medium",
+      "video_id": "6ksaVHtfBG8",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800991,
+      "qid": "331-2",
+      "duration": "medium",
+      "video_id": "t6V9i8fFADI",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800017,
+      "qid": "006-3",
+      "duration": "short",
+      "video_id": "40BlVzjxu-I",
+      "domain": "Knowledge",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802225,
+      "qid": "742-3",
+      "duration": "long",
+      "video_id": "cy40DIzOUow",
+      "domain": "Sports Competition",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801953,
+      "qid": "652-1",
+      "duration": "long",
+      "video_id": "K0m4xAfTVwM",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800332,
+      "qid": "111-3",
+      "duration": "short",
+      "video_id": "HmnKbBmYii8",
+      "domain": "Film & Television",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800380,
+      "qid": "127-3",
+      "duration": "short",
+      "video_id": "YlAefotZNAc",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801944,
+      "qid": "649-1",
+      "duration": "long",
+      "video_id": "mvpbZGwZ6_4",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802570,
+      "qid": "857-3",
+      "duration": "long",
+      "video_id": "25Pt1AZO9EM",
+      "domain": "Life Record",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801662,
+      "qid": "555-1",
+      "duration": "medium",
+      "video_id": "Zjl2vmy02As",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801608,
+      "qid": "537-1",
+      "duration": "medium",
+      "video_id": "Pf1hNFndi60",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800540,
+      "qid": "181-1",
+      "duration": "short",
+      "video_id": "8np5YKYx3sU",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800556,
+      "qid": "186-2",
+      "duration": "short",
+      "video_id": "QhL6ICNQ_So",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800223,
+      "qid": "075-2",
+      "duration": "short",
+      "video_id": "uz6rjbw0ZA0",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801295,
+      "qid": "432-3",
+      "duration": "medium",
+      "video_id": "OApAF--FqLA",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802261,
+      "qid": "754-3",
+      "duration": "long",
+      "video_id": "0k2ey_okQ4E",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802561,
+      "qid": "854-3",
+      "duration": "long",
+      "video_id": "E83XxGvEPtI",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800978,
+      "qid": "327-1",
+      "duration": "medium",
+      "video_id": "iPi-QNYgAa4",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802677,
+      "qid": "893-2",
+      "duration": "long",
+      "video_id": "WQn-c_4dVWs",
+      "domain": "Multilingual",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800789,
+      "qid": "264-1",
+      "duration": "short",
+      "video_id": "8e05W-wi38g",
+      "domain": "Life Record",
+      "task": "Spatial Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802177,
+      "qid": "726-3",
+      "duration": "long",
+      "video_id": "UyaKyS2wTQk",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801507,
+      "qid": "503-2",
+      "duration": "medium",
+      "video_id": "S_MAesZsnMk",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800664,
+      "qid": "222-2",
+      "duration": "short",
+      "video_id": "FlcVBKTSjRs",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801485,
+      "qid": "496-1",
+      "duration": "medium",
+      "video_id": "1uqupftxFOM",
+      "domain": "Artistic Performance",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801935,
+      "qid": "646-1",
+      "duration": "long",
+      "video_id": "5iA7wZfxglE",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801847,
+      "qid": "616-3",
+      "duration": "long",
+      "video_id": "aansXcMqnNk",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801658,
+      "qid": "553-3",
+      "duration": "medium",
+      "video_id": "tCRpDpDgBcE",
+      "domain": "Life Record",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800760,
+      "qid": "254-2",
+      "duration": "short",
+      "video_id": "lk2ics_YImU",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800751,
+      "qid": "251-2",
+      "duration": "short",
+      "video_id": "1sTQOxXFO44",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801481,
+      "qid": "494-3",
+      "duration": "medium",
+      "video_id": "a8IGDMrohnY",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801508,
+      "qid": "503-3",
+      "duration": "medium",
+      "video_id": "S_MAesZsnMk",
+      "domain": "Artistic Performance",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802566,
+      "qid": "856-2",
+      "duration": "long",
+      "video_id": "3HEYqZgC4ko",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800555,
+      "qid": "186-1",
+      "duration": "short",
+      "video_id": "QhL6ICNQ_So",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802392,
+      "qid": "798-2",
+      "duration": "long",
+      "video_id": "k2FIFQIYBvA",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800416,
+      "qid": "139-3",
+      "duration": "short",
+      "video_id": "80p80ynsZ78",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801544,
+      "qid": "515-3",
+      "duration": "medium",
+      "video_id": "a7jZszvFpTY",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801504,
+      "qid": "502-2",
+      "duration": "medium",
+      "video_id": "XoaWHHNiw1w",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802523,
+      "qid": "842-1",
+      "duration": "long",
+      "video_id": "CKYw_RG7i7w",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802281,
+      "qid": "761-2",
+      "duration": "long",
+      "video_id": "UZhe_SVdXRc",
+      "domain": "Sports Competition",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801596,
+      "qid": "533-1",
+      "duration": "medium",
+      "video_id": "5xi1iD4fkhc",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800085,
+      "qid": "029-2",
+      "duration": "short",
+      "video_id": "JbDRs0ja3PE",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800449,
+      "qid": "150-3",
+      "duration": "short",
+      "video_id": "Tn70NxIMk2Q",
+      "domain": "Sports Competition",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801641,
+      "qid": "548-1",
+      "duration": "medium",
+      "video_id": "-fbRaGwfqRw",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802329,
+      "qid": "777-2",
+      "duration": "long",
+      "video_id": "z9Wfy8rzwQ4",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800703,
+      "qid": "235-2",
+      "duration": "short",
+      "video_id": "kij9GXWdmik",
+      "domain": "Life Record",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801829,
+      "qid": "610-3",
+      "duration": "long",
+      "video_id": "O7zcPvQDIMU",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801240,
+      "qid": "414-2",
+      "duration": "medium",
+      "video_id": "NrtwBO_nyFA",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800663,
+      "qid": "222-1",
+      "duration": "short",
+      "video_id": "FlcVBKTSjRs",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800345,
+      "qid": "116-1",
+      "duration": "short",
+      "video_id": "qK4G2KpmqFU",
+      "domain": "Film & Television",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802127,
+      "qid": "710-1",
+      "duration": "long",
+      "video_id": "IPqb_oDlGBU",
+      "domain": "Film & Television",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800943,
+      "qid": "315-2",
+      "duration": "medium",
+      "video_id": "B2zhLYz4pYo",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800547,
+      "qid": "183-2",
+      "duration": "short",
+      "video_id": "NjxJY7P-Qpo",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        28,
+        60
+      ]
+    },
+    {
+      "id": 802616,
+      "qid": "873-1",
+      "duration": "long",
+      "video_id": "t23Zi0DBSiI",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801375,
+      "qid": "459-2",
+      "duration": "medium",
+      "video_id": "bOUSkh5PInA",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802123,
+      "qid": "708-3",
+      "duration": "long",
+      "video_id": "xGcfBRkJSWQ",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        32,
+        80
+      ]
+    },
+    {
+      "id": 801938,
+      "qid": "647-1",
+      "duration": "long",
+      "video_id": "0w4OTD4L0GQ",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801374,
+      "qid": "459-1",
+      "duration": "medium",
+      "video_id": "bOUSkh5PInA",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800294,
+      "qid": "099-1",
+      "duration": "short",
+      "video_id": "Ij-FYOrklFE",
+      "domain": "Film & Television",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800790,
+      "qid": "264-2",
+      "duration": "short",
+      "video_id": "8e05W-wi38g",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801460,
+      "qid": "487-3",
+      "duration": "medium",
+      "video_id": "UeOy1WKeTRY",
+      "domain": "Artistic Performance",
+      "task": "Spatial Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801479,
+      "qid": "494-1",
+      "duration": "medium",
+      "video_id": "a8IGDMrohnY",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802637,
+      "qid": "880-1",
+      "duration": "long",
+      "video_id": "eZ2Rt2DVGdU",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800065,
+      "qid": "022-3",
+      "duration": "short",
+      "video_id": "n3IYmdy6d4Y",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800292,
+      "qid": "098-2",
+      "duration": "short",
+      "video_id": "PU-XOFIJMlg",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802294,
+      "qid": "765-3",
+      "duration": "long",
+      "video_id": "wNpA02SNgUg",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801276,
+      "qid": "426-2",
+      "duration": "medium",
+      "video_id": "vv6ATRPUjrI",
+      "domain": "Film & Television",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802260,
+      "qid": "754-2",
+      "duration": "long",
+      "video_id": "0k2ey_okQ4E",
+      "domain": "Sports Competition",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801239,
+      "qid": "414-1",
+      "duration": "medium",
+      "video_id": "NrtwBO_nyFA",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802690,
+      "qid": "897-3",
+      "duration": "long",
+      "video_id": "nO2B4haj2BQ",
+      "domain": "Multilingual",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800384,
+      "qid": "129-1",
+      "duration": "short",
+      "video_id": "tNQo2GTbP6s",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800303,
+      "qid": "102-1",
+      "duration": "short",
+      "video_id": "0IdYJGBmguM",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801575,
+      "qid": "526-1",
+      "duration": "medium",
+      "video_id": "3EQzRz-V7uE",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800293,
+      "qid": "098-3",
+      "duration": "short",
+      "video_id": "PU-XOFIJMlg",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801592,
+      "qid": "531-3",
+      "duration": "medium",
+      "video_id": "xk8PdL_PdSo",
+      "domain": "Life Record",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802525,
+      "qid": "842-3",
+      "duration": "long",
+      "video_id": "CKYw_RG7i7w",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802399,
+      "qid": "800-3",
+      "duration": "long",
+      "video_id": "Cb91B0wZYLE",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801609,
+      "qid": "537-2",
+      "duration": "medium",
+      "video_id": "Pf1hNFndi60",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800855,
+      "qid": "286-1",
+      "duration": "short",
+      "video_id": "5kmnEgBSCfg",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802315,
+      "qid": "772-3",
+      "duration": "long",
+      "video_id": "HKbJtgUrHGk",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801628,
+      "qid": "543-3",
+      "duration": "medium",
+      "video_id": "MZEdnBcLcfg",
+      "domain": "Life Record",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802429,
+      "qid": "810-3",
+      "duration": "long",
+      "video_id": "N62mrplIygc",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800572,
+      "qid": "191-3",
+      "duration": "short",
+      "video_id": "vQTQJ1Mlzqo",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801032,
+      "qid": "345-1",
+      "duration": "medium",
+      "video_id": "pSHVbLPWA28",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800275,
+      "qid": "092-3",
+      "duration": "short",
+      "video_id": "3rTsETO3s9U",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802249,
+      "qid": "750-3",
+      "duration": "long",
+      "video_id": "sxrx7oCrb3A",
+      "domain": "Sports Competition",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800089,
+      "qid": "030-3",
+      "duration": "short",
+      "video_id": "39HTpUG1MwQ",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801543,
+      "qid": "515-2",
+      "duration": "medium",
+      "video_id": "a7jZszvFpTY",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800291,
+      "qid": "098-1",
+      "duration": "short",
+      "video_id": "PU-XOFIJMlg",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802126,
+      "qid": "709-3",
+      "duration": "long",
+      "video_id": "XRQ2L8BaI1A",
+      "domain": "Film & Television",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801247,
+      "qid": "416-3",
+      "duration": "medium",
+      "video_id": "B7-6lRo2m4Y",
+      "domain": "Film & Television",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801698,
+      "qid": "567-1",
+      "duration": "medium",
+      "video_id": "sr284c-q8oY",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801050,
+      "qid": "351-1",
+      "duration": "medium",
+      "video_id": "pmF41T52nJs",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800665,
+      "qid": "222-3",
+      "duration": "short",
+      "video_id": "FlcVBKTSjRs",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802507,
+      "qid": "836-3",
+      "duration": "long",
+      "video_id": "wTlERUE8LVw",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800095,
+      "qid": "032-3",
+      "duration": "short",
+      "video_id": "X30VlGh3HwQ",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802014,
+      "qid": "672-2",
+      "duration": "long",
+      "video_id": "Vu_NnDWxKY4",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800571,
+      "qid": "191-2",
+      "duration": "short",
+      "video_id": "vQTQJ1Mlzqo",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801732,
+      "qid": "578-2",
+      "duration": "medium",
+      "video_id": "l73rmrLTHQc",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800191,
+      "qid": "064-3",
+      "duration": "short",
+      "video_id": "9_M4bNOxsYs",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801982,
+      "qid": "661-3",
+      "duration": "long",
+      "video_id": "CoPfYGgzCkM",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801486,
+      "qid": "496-2",
+      "duration": "medium",
+      "video_id": "1uqupftxFOM",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802015,
+      "qid": "672-3",
+      "duration": "long",
+      "video_id": "Vu_NnDWxKY4",
+      "domain": "Knowledge",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802203,
+      "qid": "735-2",
+      "duration": "long",
+      "video_id": "ot4P2G1MRLw",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801733,
+      "qid": "578-3",
+      "duration": "medium",
+      "video_id": "l73rmrLTHQc",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802550,
+      "qid": "851-1",
+      "duration": "long",
+      "video_id": "Lo-ewzf-Q1k",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800477,
+      "qid": "160-1",
+      "duration": "short",
+      "video_id": "njc90ODIbLc",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800093,
+      "qid": "032-1",
+      "duration": "short",
+      "video_id": "X30VlGh3HwQ",
+      "domain": "Knowledge",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801636,
+      "qid": "546-2",
+      "duration": "medium",
+      "video_id": "x8zGsWuu-e0",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800496,
+      "qid": "166-2",
+      "duration": "short",
+      "video_id": "ejFVFtJdP3s",
+      "domain": "Sports Competition",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801359,
+      "qid": "454-1",
+      "duration": "medium",
+      "video_id": "_8lBR0E_Tx8",
+      "domain": "Sports Competition",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800693,
+      "qid": "232-1",
+      "duration": "short",
+      "video_id": "zPx3EibuO_w",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802259,
+      "qid": "754-1",
+      "duration": "long",
+      "video_id": "0k2ey_okQ4E",
+      "domain": "Sports Competition",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801980,
+      "qid": "661-1",
+      "duration": "long",
+      "video_id": "CoPfYGgzCkM",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801436,
+      "qid": "479-3",
+      "duration": "medium",
+      "video_id": "hQYRDNl-lGI",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802160,
+      "qid": "721-1",
+      "duration": "long",
+      "video_id": "qd2ivr-5oEM",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802387,
+      "qid": "796-3",
+      "duration": "long",
+      "video_id": "_eJsOYC8SVU",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800607,
+      "qid": "203-2",
+      "duration": "short",
+      "video_id": "mD_7mhnPS_Y",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801627,
+      "qid": "543-2",
+      "duration": "medium",
+      "video_id": "MZEdnBcLcfg",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800691,
+      "qid": "231-2",
+      "duration": "short",
+      "video_id": "KfTtpoIovuk",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801480,
+      "qid": "494-2",
+      "duration": "medium",
+      "video_id": "a8IGDMrohnY",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801158,
+      "qid": "387-1",
+      "duration": "medium",
+      "video_id": "Lyv_2usFQA0",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800189,
+      "qid": "064-1",
+      "duration": "short",
+      "video_id": "9_M4bNOxsYs",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801912,
+      "qid": "638-2",
+      "duration": "long",
+      "video_id": "mzoX7zEZ6h4",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801987,
+      "qid": "663-2",
+      "duration": "long",
+      "video_id": "eqJPDJr_irE",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801642,
+      "qid": "548-2",
+      "duration": "medium",
+      "video_id": "-fbRaGwfqRw",
+      "domain": "Life Record",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800252,
+      "qid": "085-1",
+      "duration": "short",
+      "video_id": "hUrjmA0fhsc",
+      "domain": "Knowledge",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801226,
+      "qid": "409-3",
+      "duration": "medium",
+      "video_id": "uMIohuKRq58",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802425,
+      "qid": "809-2",
+      "duration": "long",
+      "video_id": "o6gD9_akew0",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802292,
+      "qid": "765-1",
+      "duration": "long",
+      "video_id": "wNpA02SNgUg",
+      "domain": "Sports Competition",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800563,
+      "qid": "188-3",
+      "duration": "short",
+      "video_id": "XK6ApJHa59I",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801737,
+      "qid": "580-1",
+      "duration": "medium",
+      "video_id": "LVRcD_-ht3g",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800668,
+      "qid": "223-3",
+      "duration": "short",
+      "video_id": "OCTekmo_szs",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801913,
+      "qid": "638-3",
+      "duration": "long",
+      "video_id": "mzoX7zEZ6h4",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802352,
+      "qid": "785-1",
+      "duration": "long",
+      "video_id": "jIx5Zi84Z3Q",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801444,
+      "qid": "482-2",
+      "duration": "medium",
+      "video_id": "-3t1rj8g6yg",
+      "domain": "Artistic Performance",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800608,
+      "qid": "203-3",
+      "duration": "short",
+      "video_id": "mD_7mhnPS_Y",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800876,
+      "qid": "293-1",
+      "duration": "short",
+      "video_id": "PYZSjin_Pe8",
+      "domain": "Multilingual",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801371,
+      "qid": "458-1",
+      "duration": "medium",
+      "video_id": "6ksaVHtfBG8",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801361,
+      "qid": "454-3",
+      "duration": "medium",
+      "video_id": "_8lBR0E_Tx8",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800041,
+      "qid": "014-3",
+      "duration": "short",
+      "video_id": "uqILuTcux_o",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802314,
+      "qid": "772-2",
+      "duration": "long",
+      "video_id": "HKbJtgUrHGk",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801523,
+      "qid": "508-3",
+      "duration": "medium",
+      "video_id": "QopYbLq-zIQ",
+      "domain": "Artistic Performance",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802506,
+      "qid": "836-2",
+      "duration": "long",
+      "video_id": "wTlERUE8LVw",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800087,
+      "qid": "030-1",
+      "duration": "short",
+      "video_id": "39HTpUG1MwQ",
+      "domain": "Knowledge",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800892,
+      "qid": "298-2",
+      "duration": "short",
+      "video_id": "4ZK-m01XSQ8",
+      "domain": "Multilingual",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802676,
+      "qid": "893-1",
+      "duration": "long",
+      "video_id": "WQn-c_4dVWs",
+      "domain": "Multilingual",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801034,
+      "qid": "345-3",
+      "duration": "medium",
+      "video_id": "pSHVbLPWA28",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802354,
+      "qid": "785-3",
+      "duration": "long",
+      "video_id": "jIx5Zi84Z3Q",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800992,
+      "qid": "331-3",
+      "duration": "medium",
+      "video_id": "t6V9i8fFADI",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800331,
+      "qid": "111-2",
+      "duration": "short",
+      "video_id": "HmnKbBmYii8",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802176,
+      "qid": "726-2",
+      "duration": "long",
+      "video_id": "UyaKyS2wTQk",
+      "domain": "Film & Television",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801635,
+      "qid": "546-1",
+      "duration": "medium",
+      "video_id": "x8zGsWuu-e0",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802618,
+      "qid": "873-3",
+      "duration": "long",
+      "video_id": "t23Zi0DBSiI",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801590,
+      "qid": "531-1",
+      "duration": "medium",
+      "video_id": "xk8PdL_PdSo",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800070,
+      "qid": "024-2",
+      "duration": "short",
+      "video_id": "jkNxmTrrZSk",
+      "domain": "Knowledge",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800483,
+      "qid": "162-1",
+      "duration": "short",
+      "video_id": "8y2Hj7GDcwI",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801033,
+      "qid": "345-2",
+      "duration": "medium",
+      "video_id": "pSHVbLPWA28",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802224,
+      "qid": "742-2",
+      "duration": "long",
+      "video_id": "cy40DIzOUow",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800756,
+      "qid": "253-1",
+      "duration": "short",
+      "video_id": "kePBvNotYy4",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801445,
+      "qid": "482-3",
+      "duration": "medium",
+      "video_id": "-3t1rj8g6yg",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802293,
+      "qid": "765-2",
+      "duration": "long",
+      "video_id": "wNpA02SNgUg",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800346,
+      "qid": "116-2",
+      "duration": "short",
+      "video_id": "qK4G2KpmqFU",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802649,
+      "qid": "884-1",
+      "duration": "long",
+      "video_id": "0kRsiSdDFYg",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800495,
+      "qid": "166-1",
+      "duration": "short",
+      "video_id": "ejFVFtJdP3s",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800948,
+      "qid": "317-1",
+      "duration": "medium",
+      "video_id": "Bkheu99K5lY",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800532,
+      "qid": "178-2",
+      "duration": "short",
+      "video_id": "IPevXMMEVQ0",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802568,
+      "qid": "857-1",
+      "duration": "long",
+      "video_id": "25Pt1AZO9EM",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801294,
+      "qid": "432-2",
+      "duration": "medium",
+      "video_id": "OApAF--FqLA",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802330,
+      "qid": "777-3",
+      "duration": "long",
+      "video_id": "z9Wfy8rzwQ4",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800016,
+      "qid": "006-2",
+      "duration": "short",
+      "video_id": "40BlVzjxu-I",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801156,
+      "qid": "386-2",
+      "duration": "medium",
+      "video_id": "yU5kPoc7sL4",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800791,
+      "qid": "264-3",
+      "duration": "short",
+      "video_id": "8e05W-wi38g",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801058,
+      "qid": "353-3",
+      "duration": "medium",
+      "video_id": "wdcXmerZWDc",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802202,
+      "qid": "735-1",
+      "duration": "long",
+      "video_id": "ot4P2G1MRLw",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802019,
+      "qid": "674-1",
+      "duration": "long",
+      "video_id": "gKjpYd1Ogwg",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801275,
+      "qid": "426-1",
+      "duration": "medium",
+      "video_id": "vv6ATRPUjrI",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801052,
+      "qid": "351-3",
+      "duration": "medium",
+      "video_id": "pmF41T52nJs",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800088,
+      "qid": "030-2",
+      "duration": "short",
+      "video_id": "39HTpUG1MwQ",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800666,
+      "qid": "223-1",
+      "duration": "short",
+      "video_id": "OCTekmo_szs",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802100,
+      "qid": "701-1",
+      "duration": "long",
+      "video_id": "-dfvdKf-KR0",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802553,
+      "qid": "852-1",
+      "duration": "long",
+      "video_id": "eno3UMEMQJI",
+      "domain": "Life Record",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801985,
+      "qid": "662-3",
+      "duration": "long",
+      "video_id": "oT1irsG3wE0",
+      "domain": "Knowledge",
+      "task": "Spatial Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800117,
+      "qid": "040-1",
+      "duration": "short",
+      "video_id": "5ksVshqVuiM",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800379,
+      "qid": "127-2",
+      "duration": "short",
+      "video_id": "YlAefotZNAc",
+      "domain": "Film & Television",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801345,
+      "qid": "449-2",
+      "duration": "medium",
+      "video_id": "uKIk-QbbcO8",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801337,
+      "qid": "446-3",
+      "duration": "medium",
+      "video_id": "ACvLYz9nHvg",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801056,
+      "qid": "353-1",
+      "duration": "medium",
+      "video_id": "wdcXmerZWDc",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800084,
+      "qid": "029-1",
+      "duration": "short",
+      "video_id": "JbDRs0ja3PE",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800063,
+      "qid": "022-1",
+      "duration": "short",
+      "video_id": "n3IYmdy6d4Y",
+      "domain": "Knowledge",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801934,
+      "qid": "645-3",
+      "duration": "long",
+      "video_id": "c08Zzc0xepI",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801043,
+      "qid": "348-3",
+      "duration": "medium",
+      "video_id": "HLxvq_M4218",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802150,
+      "qid": "717-3",
+      "duration": "long",
+      "video_id": "068rdc75mHM",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801946,
+      "qid": "649-3",
+      "duration": "long",
+      "video_id": "mvpbZGwZ6_4",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800253,
+      "qid": "085-2",
+      "duration": "short",
+      "video_id": "hUrjmA0fhsc",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800548,
+      "qid": "183-3",
+      "duration": "short",
+      "video_id": "NjxJY7P-Qpo",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        28,
+        60
+      ]
+    },
+    {
+      "id": 801459,
+      "qid": "487-2",
+      "duration": "medium",
+      "video_id": "UeOy1WKeTRY",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801503,
+      "qid": "502-1",
+      "duration": "medium",
+      "video_id": "XoaWHHNiw1w",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802247,
+      "qid": "750-1",
+      "duration": "long",
+      "video_id": "sxrx7oCrb3A",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800385,
+      "qid": "129-2",
+      "duration": "short",
+      "video_id": "tNQo2GTbP6s",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800562,
+      "qid": "188-2",
+      "duration": "short",
+      "video_id": "XK6ApJHa59I",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801788,
+      "qid": "597-1",
+      "duration": "medium",
+      "video_id": "5R64pAPUZmk",
+      "domain": "Multilingual",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802639,
+      "qid": "880-3",
+      "duration": "long",
+      "video_id": "eZ2Rt2DVGdU",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802560,
+      "qid": "854-2",
+      "duration": "long",
+      "video_id": "E83XxGvEPtI",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800928,
+      "qid": "310-2",
+      "duration": "medium",
+      "video_id": "A9fQPzZ1-hg",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800484,
+      "qid": "162-2",
+      "duration": "short",
+      "video_id": "8y2Hj7GDcwI",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801981,
+      "qid": "661-2",
+      "duration": "long",
+      "video_id": "CoPfYGgzCkM",
+      "domain": "Knowledge",
+      "task": "Spatial Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801664,
+      "qid": "555-3",
+      "duration": "medium",
+      "video_id": "Zjl2vmy02As",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800472,
+      "qid": "158-2",
+      "duration": "short",
+      "video_id": "uJFbOrNrL3w",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802282,
+      "qid": "761-3",
+      "duration": "long",
+      "video_id": "UZhe_SVdXRc",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801227,
+      "qid": "410-1",
+      "duration": "medium",
+      "video_id": "uC9qU3X1JgM",
+      "domain": "Film & Television",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800478,
+      "qid": "160-2",
+      "duration": "short",
+      "video_id": "njc90ODIbLc",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802689,
+      "qid": "897-2",
+      "duration": "long",
+      "video_id": "nO2B4haj2BQ",
+      "domain": "Multilingual",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801252,
+      "qid": "418-2",
+      "duration": "medium",
+      "video_id": "9Y-YJEtxHeo",
+      "domain": "Film & Television",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800702,
+      "qid": "235-1",
+      "duration": "short",
+      "video_id": "kij9GXWdmik",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801232,
+      "qid": "411-3",
+      "duration": "medium",
+      "video_id": "K759eXmaMTY",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802419,
+      "qid": "807-2",
+      "duration": "long",
+      "video_id": "dLjOLXmu68M",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800039,
+      "qid": "014-1",
+      "duration": "short",
+      "video_id": "uqILuTcux_o",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802427,
+      "qid": "810-1",
+      "duration": "long",
+      "video_id": "N62mrplIygc",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801417,
+      "qid": "473-2",
+      "duration": "medium",
+      "video_id": "G-mmtUxSt5k",
+      "domain": "Sports Competition",
+      "task": "Spatial Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801977,
+      "qid": "660-1",
+      "duration": "long",
+      "video_id": "7MFKy7DJsCY",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800072,
+      "qid": "025-1",
+      "duration": "short",
+      "video_id": "ebzbKa32kuk",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801224,
+      "qid": "409-1",
+      "duration": "medium",
+      "video_id": "uMIohuKRq58",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800473,
+      "qid": "158-3",
+      "duration": "short",
+      "video_id": "uJFbOrNrL3w",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801251,
+      "qid": "418-1",
+      "duration": "medium",
+      "video_id": "9Y-YJEtxHeo",
+      "domain": "Film & Television",
+      "task": "Spatial Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801399,
+      "qid": "467-2",
+      "duration": "medium",
+      "video_id": "vf3sPa2W0sA",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802021,
+      "qid": "674-3",
+      "duration": "long",
+      "video_id": "gKjpYd1Ogwg",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800830,
+      "qid": "277-3",
+      "duration": "short",
+      "video_id": "H8fbAFOMTp4",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801936,
+      "qid": "646-2",
+      "duration": "long",
+      "video_id": "5iA7wZfxglE",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801597,
+      "qid": "533-2",
+      "duration": "medium",
+      "video_id": "5xi1iD4fkhc",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802339,
+      "qid": "780-3",
+      "duration": "long",
+      "video_id": "0iED5BojTMI",
+      "domain": "Sports Competition",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800709,
+      "qid": "237-2",
+      "duration": "short",
+      "video_id": "YZ11C-U7S8I",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800406,
+      "qid": "136-2",
+      "duration": "short",
+      "video_id": "LlajSKnbcGk",
+      "domain": "Sports Competition",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802420,
+      "qid": "807-3",
+      "duration": "long",
+      "video_id": "dLjOLXmu68M",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801782,
+      "qid": "595-1",
+      "duration": "medium",
+      "video_id": "cVIfe0Gxa64",
+      "domain": "Multilingual",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800891,
+      "qid": "298-1",
+      "duration": "short",
+      "video_id": "4ZK-m01XSQ8",
+      "domain": "Multilingual",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801591,
+      "qid": "531-2",
+      "duration": "medium",
+      "video_id": "xk8PdL_PdSo",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800878,
+      "qid": "293-3",
+      "duration": "short",
+      "video_id": "PYZSjin_Pe8",
+      "domain": "Multilingual",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802569,
+      "qid": "857-2",
+      "duration": "long",
+      "video_id": "25Pt1AZO9EM",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801335,
+      "qid": "446-1",
+      "duration": "medium",
+      "video_id": "ACvLYz9nHvg",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801860,
+      "qid": "621-1",
+      "duration": "long",
+      "video_id": "5LU_XY0z2ZY",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802328,
+      "qid": "777-1",
+      "duration": "long",
+      "video_id": "z9Wfy8rzwQ4",
+      "domain": "Sports Competition",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801988,
+      "qid": "663-3",
+      "duration": "long",
+      "video_id": "eqJPDJr_irE",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801080,
+      "qid": "361-1",
+      "duration": "medium",
+      "video_id": "gT2lNXqt2V0",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800999,
+      "qid": "334-1",
+      "duration": "medium",
+      "video_id": "257wV-AbKaE",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800542,
+      "qid": "181-3",
+      "duration": "short",
+      "video_id": "8np5YKYx3sU",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800557,
+      "qid": "186-3",
+      "duration": "short",
+      "video_id": "QhL6ICNQ_So",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800118,
+      "qid": "040-2",
+      "duration": "short",
+      "video_id": "5ksVshqVuiM",
+      "domain": "Knowledge",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801246,
+      "qid": "416-2",
+      "duration": "medium",
+      "video_id": "B7-6lRo2m4Y",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801920,
+      "qid": "641-1",
+      "duration": "long",
+      "video_id": "rD5oDjk3IOU",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801082,
+      "qid": "361-3",
+      "duration": "medium",
+      "video_id": "gT2lNXqt2V0",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800497,
+      "qid": "166-3",
+      "duration": "short",
+      "video_id": "ejFVFtJdP3s",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802385,
+      "qid": "796-1",
+      "duration": "long",
+      "video_id": "_eJsOYC8SVU",
+      "domain": "Artistic Performance",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800498,
+      "qid": "167-1",
+      "duration": "short",
+      "video_id": "913JhnW28U4",
+      "domain": "Sports Competition",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802377,
+      "qid": "793-2",
+      "duration": "long",
+      "video_id": "hIJtZN8w03A",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800222,
+      "qid": "075-1",
+      "duration": "short",
+      "video_id": "uz6rjbw0ZA0",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801577,
+      "qid": "526-3",
+      "duration": "medium",
+      "video_id": "3EQzRz-V7uE",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802650,
+      "qid": "884-2",
+      "duration": "long",
+      "video_id": "0kRsiSdDFYg",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801418,
+      "qid": "473-3",
+      "duration": "medium",
+      "video_id": "G-mmtUxSt5k",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801487,
+      "qid": "496-3",
+      "duration": "medium",
+      "video_id": "1uqupftxFOM",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801061,
+      "qid": "354-3",
+      "duration": "medium",
+      "video_id": "HooZ84rpovQ",
+      "domain": "Knowledge",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800780,
+      "qid": "261-1",
+      "duration": "short",
+      "video_id": "aWBRHk_-5as",
+      "domain": "Life Record",
+      "task": "Spatial Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800083,
+      "qid": "028-3",
+      "duration": "short",
+      "video_id": "TVkck1ACKDQ",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802013,
+      "qid": "672-1",
+      "duration": "long",
+      "video_id": "Vu_NnDWxKY4",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802052,
+      "qid": "685-1",
+      "duration": "long",
+      "video_id": "nVtb2vNUOdU",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800758,
+      "qid": "253-3",
+      "duration": "short",
+      "video_id": "kePBvNotYy4",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801861,
+      "qid": "621-2",
+      "duration": "long",
+      "video_id": "5LU_XY0z2ZY",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800094,
+      "qid": "032-2",
+      "duration": "short",
+      "video_id": "X30VlGh3HwQ",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802338,
+      "qid": "780-2",
+      "duration": "long",
+      "video_id": "0iED5BojTMI",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801521,
+      "qid": "508-1",
+      "duration": "medium",
+      "video_id": "QopYbLq-zIQ",
+      "domain": "Artistic Performance",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801228,
+      "qid": "410-2",
+      "duration": "medium",
+      "video_id": "uC9qU3X1JgM",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802688,
+      "qid": "897-1",
+      "duration": "long",
+      "video_id": "nO2B4haj2BQ",
+      "domain": "Multilingual",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800273,
+      "qid": "092-1",
+      "duration": "short",
+      "video_id": "3rTsETO3s9U",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800708,
+      "qid": "237-1",
+      "duration": "short",
+      "video_id": "YZ11C-U7S8I",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800950,
+      "qid": "317-3",
+      "duration": "medium",
+      "video_id": "Bkheu99K5lY",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802020,
+      "qid": "674-2",
+      "duration": "long",
+      "video_id": "gKjpYd1Ogwg",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801458,
+      "qid": "487-1",
+      "duration": "medium",
+      "video_id": "UeOy1WKeTRY",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802378,
+      "qid": "793-3",
+      "duration": "long",
+      "video_id": "hIJtZN8w03A",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802486,
+      "qid": "829-3",
+      "duration": "long",
+      "video_id": "h5Jx12SYKzk",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801135,
+      "qid": "379-2",
+      "duration": "medium",
+      "video_id": "BxrolAZXZFg",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800752,
+      "qid": "251-3",
+      "duration": "short",
+      "video_id": "1sTQOxXFO44",
+      "domain": "Life Record",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800574,
+      "qid": "192-2",
+      "duration": "short",
+      "video_id": "gTBRQaBRiSs",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801245,
+      "qid": "416-1",
+      "duration": "medium",
+      "video_id": "B7-6lRo2m4Y",
+      "domain": "Film & Television",
+      "task": "Spatial Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801051,
+      "qid": "351-2",
+      "duration": "medium",
+      "video_id": "pmF41T52nJs",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801933,
+      "qid": "645-2",
+      "duration": "long",
+      "video_id": "c08Zzc0xepI",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802393,
+      "qid": "798-3",
+      "duration": "long",
+      "video_id": "k2FIFQIYBvA",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800856,
+      "qid": "286-2",
+      "duration": "short",
+      "video_id": "5kmnEgBSCfg",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800757,
+      "qid": "253-2",
+      "duration": "short",
+      "video_id": "kePBvNotYy4",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801443,
+      "qid": "482-1",
+      "duration": "medium",
+      "video_id": "-3t1rj8g6yg",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801344,
+      "qid": "449-1",
+      "duration": "medium",
+      "video_id": "uKIk-QbbcO8",
+      "domain": "Sports Competition",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801656,
+      "qid": "553-1",
+      "duration": "medium",
+      "video_id": "tCRpDpDgBcE",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801937,
+      "qid": "646-3",
+      "duration": "long",
+      "video_id": "5iA7wZfxglE",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801978,
+      "qid": "660-2",
+      "duration": "long",
+      "video_id": "7MFKy7DJsCY",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800186,
+      "qid": "063-1",
+      "duration": "short",
+      "video_id": "eTLMWnsStuk",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800750,
+      "qid": "251-1",
+      "duration": "short",
+      "video_id": "1sTQOxXFO44",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800638,
+      "qid": "213-3",
+      "duration": "short",
+      "video_id": "KEy2iCzpce4",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801939,
+      "qid": "647-2",
+      "duration": "long",
+      "video_id": "0w4OTD4L0GQ",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801435,
+      "qid": "479-2",
+      "duration": "medium",
+      "video_id": "hQYRDNl-lGI",
+      "domain": "Sports Competition",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800781,
+      "qid": "261-2",
+      "duration": "short",
+      "video_id": "aWBRHk_-5as",
+      "domain": "Life Record",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802586,
+      "qid": "863-1",
+      "duration": "long",
+      "video_id": "rSnQR7vGqMY",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801542,
+      "qid": "515-1",
+      "duration": "medium",
+      "video_id": "a7jZszvFpTY",
+      "domain": "Artistic Performance",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800415,
+      "qid": "139-2",
+      "duration": "short",
+      "video_id": "80p80ynsZ78",
+      "domain": "Sports Competition",
+      "task": "Spatial Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801922,
+      "qid": "641-3",
+      "duration": "long",
+      "video_id": "rD5oDjk3IOU",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802376,
+      "qid": "793-1",
+      "duration": "long",
+      "video_id": "hIJtZN8w03A",
+      "domain": "Artistic Performance",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800949,
+      "qid": "317-2",
+      "duration": "medium",
+      "video_id": "Bkheu99K5lY",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801000,
+      "qid": "334-2",
+      "duration": "medium",
+      "video_id": "257wV-AbKaE",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800690,
+      "qid": "231-1",
+      "duration": "short",
+      "video_id": "KfTtpoIovuk",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800064,
+      "qid": "022-2",
+      "duration": "short",
+      "video_id": "n3IYmdy6d4Y",
+      "domain": "Knowledge",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800224,
+      "qid": "075-3",
+      "duration": "short",
+      "video_id": "uz6rjbw0ZA0",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802101,
+      "qid": "701-2",
+      "duration": "long",
+      "video_id": "-dfvdKf-KR0",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801225,
+      "qid": "409-2",
+      "duration": "medium",
+      "video_id": "uMIohuKRq58",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801730,
+      "qid": "577-3",
+      "duration": "medium",
+      "video_id": "VoJ-Ey6q8uM",
+      "domain": "Life Record",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802426,
+      "qid": "809-3",
+      "duration": "long",
+      "video_id": "o6gD9_akew0",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800015,
+      "qid": "006-1",
+      "duration": "short",
+      "video_id": "40BlVzjxu-I",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802587,
+      "qid": "863-2",
+      "duration": "long",
+      "video_id": "rSnQR7vGqMY",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800018,
+      "qid": "007-1",
+      "duration": "short",
+      "video_id": "0ay2Qy3wBe8",
+      "domain": "Knowledge",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801097,
+      "qid": "366-3",
+      "duration": "medium",
+      "video_id": "zOgYnntFl-k",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801231,
+      "qid": "411-2",
+      "duration": "medium",
+      "video_id": "K759eXmaMTY",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801818,
+      "qid": "607-1",
+      "duration": "long",
+      "video_id": "zxKPjD8urG4",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801159,
+      "qid": "387-2",
+      "duration": "medium",
+      "video_id": "Lyv_2usFQA0",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802353,
+      "qid": "785-2",
+      "duration": "long",
+      "video_id": "jIx5Zi84Z3Q",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802149,
+      "qid": "717-2",
+      "duration": "long",
+      "video_id": "068rdc75mHM",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800782,
+      "qid": "261-3",
+      "duration": "short",
+      "video_id": "aWBRHk_-5as",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801059,
+      "qid": "354-1",
+      "duration": "medium",
+      "video_id": "HooZ84rpovQ",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800019,
+      "qid": "007-2",
+      "duration": "short",
+      "video_id": "0ay2Qy3wBe8",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801663,
+      "qid": "555-2",
+      "duration": "medium",
+      "video_id": "Zjl2vmy02As",
+      "domain": "Life Record",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802129,
+      "qid": "710-3",
+      "duration": "long",
+      "video_id": "IPqb_oDlGBU",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801057,
+      "qid": "353-2",
+      "duration": "medium",
+      "video_id": "wdcXmerZWDc",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800447,
+      "qid": "150-1",
+      "duration": "short",
+      "video_id": "Tn70NxIMk2Q",
+      "domain": "Sports Competition",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800485,
+      "qid": "162-3",
+      "duration": "short",
+      "video_id": "8y2Hj7GDcwI",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802162,
+      "qid": "721-3",
+      "duration": "long",
+      "video_id": "qd2ivr-5oEM",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801784,
+      "qid": "595-3",
+      "duration": "medium",
+      "video_id": "cVIfe0Gxa64",
+      "domain": "Multilingual",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801790,
+      "qid": "597-3",
+      "duration": "medium",
+      "video_id": "5R64pAPUZmk",
+      "domain": "Multilingual",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802517,
+      "qid": "840-1",
+      "duration": "long",
+      "video_id": "y9Fne3oUwX4",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802424,
+      "qid": "809-1",
+      "duration": "long",
+      "video_id": "o6gD9_akew0",
+      "domain": "Artistic Performance",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800187,
+      "qid": "063-2",
+      "duration": "short",
+      "video_id": "eTLMWnsStuk",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800330,
+      "qid": "111-1",
+      "duration": "short",
+      "video_id": "HmnKbBmYii8",
+      "domain": "Film & Television",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800927,
+      "qid": "310-1",
+      "duration": "medium",
+      "video_id": "A9fQPzZ1-hg",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802559,
+      "qid": "854-1",
+      "duration": "long",
+      "video_id": "E83XxGvEPtI",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800393,
+      "qid": "132-1",
+      "duration": "short",
+      "video_id": "4V6G0qYVoBg",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801945,
+      "qid": "649-2",
+      "duration": "long",
+      "video_id": "mvpbZGwZ6_4",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800939,
+      "qid": "314-1",
+      "duration": "medium",
+      "video_id": "1pHkv4KUiFY",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800040,
+      "qid": "014-2",
+      "duration": "short",
+      "video_id": "uqILuTcux_o",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802337,
+      "qid": "780-1",
+      "duration": "long",
+      "video_id": "0iED5BojTMI",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800929,
+      "qid": "310-3",
+      "duration": "medium",
+      "video_id": "A9fQPzZ1-hg",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801506,
+      "qid": "503-1",
+      "duration": "medium",
+      "video_id": "S_MAesZsnMk",
+      "domain": "Artistic Performance",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800086,
+      "qid": "029-3",
+      "duration": "short",
+      "video_id": "JbDRs0ja3PE",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802122,
+      "qid": "708-2",
+      "duration": "long",
+      "video_id": "xGcfBRkJSWQ",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        32,
+        80
+      ]
+    },
+    {
+      "id": 800394,
+      "qid": "132-2",
+      "duration": "short",
+      "video_id": "4V6G0qYVoBg",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801360,
+      "qid": "454-2",
+      "duration": "medium",
+      "video_id": "_8lBR0E_Tx8",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801522,
+      "qid": "508-2",
+      "duration": "medium",
+      "video_id": "QopYbLq-zIQ",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800082,
+      "qid": "028-2",
+      "duration": "short",
+      "video_id": "TVkck1ACKDQ",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800479,
+      "qid": "160-3",
+      "duration": "short",
+      "video_id": "njc90ODIbLc",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802585,
+      "qid": "862-3",
+      "duration": "long",
+      "video_id": "uzyYKAPcfmE",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802053,
+      "qid": "685-2",
+      "duration": "long",
+      "video_id": "nVtb2vNUOdU",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800233,
+      "qid": "078-3",
+      "duration": "short",
+      "video_id": "SnOc5W0PgVE",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802588,
+      "qid": "863-3",
+      "duration": "long",
+      "video_id": "rSnQR7vGqMY",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801657,
+      "qid": "553-2",
+      "duration": "medium",
+      "video_id": "tCRpDpDgBcE",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800071,
+      "qid": "024-3",
+      "duration": "short",
+      "video_id": "jkNxmTrrZSk",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802524,
+      "qid": "842-2",
+      "duration": "long",
+      "video_id": "CKYw_RG7i7w",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800942,
+      "qid": "315-1",
+      "duration": "medium",
+      "video_id": "B2zhLYz4pYo",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801789,
+      "qid": "597-2",
+      "duration": "medium",
+      "video_id": "5R64pAPUZmk",
+      "domain": "Multilingual",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801253,
+      "qid": "418-3",
+      "duration": "medium",
+      "video_id": "9Y-YJEtxHeo",
+      "domain": "Film & Television",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801911,
+      "qid": "638-1",
+      "duration": "long",
+      "video_id": "mzoX7zEZ6h4",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802386,
+      "qid": "796-2",
+      "duration": "long",
+      "video_id": "_eJsOYC8SVU",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800694,
+      "qid": "232-2",
+      "duration": "short",
+      "video_id": "zPx3EibuO_w",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800073,
+      "qid": "025-2",
+      "duration": "short",
+      "video_id": "ebzbKa32kuk",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800190,
+      "qid": "064-2",
+      "duration": "short",
+      "video_id": "9_M4bNOxsYs",
+      "domain": "Knowledge",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802194,
+      "qid": "732-2",
+      "duration": "long",
+      "video_id": "xvQOEdwAgj0",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802583,
+      "qid": "862-1",
+      "duration": "long",
+      "video_id": "uzyYKAPcfmE",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801400,
+      "qid": "467-3",
+      "duration": "medium",
+      "video_id": "vf3sPa2W0sA",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801081,
+      "qid": "361-2",
+      "duration": "medium",
+      "video_id": "gT2lNXqt2V0",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800254,
+      "qid": "085-3",
+      "duration": "short",
+      "video_id": "hUrjmA0fhsc",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802313,
+      "qid": "772-1",
+      "duration": "long",
+      "video_id": "HKbJtgUrHGk",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801820,
+      "qid": "607-3",
+      "duration": "long",
+      "video_id": "zxKPjD8urG4",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801700,
+      "qid": "567-3",
+      "duration": "medium",
+      "video_id": "sr284c-q8oY",
+      "domain": "Life Record",
+      "task": "Spatial Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800958,
+      "qid": "320-2",
+      "duration": "medium",
+      "video_id": "z2APU5ob9Og",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        44,
+        44
+      ]
+    },
+    {
+      "id": 800232,
+      "qid": "078-2",
+      "duration": "short",
+      "video_id": "SnOc5W0PgVE",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800074,
+      "qid": "025-3",
+      "duration": "short",
+      "video_id": "ebzbKa32kuk",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800347,
+      "qid": "116-3",
+      "duration": "short",
+      "video_id": "qK4G2KpmqFU",
+      "domain": "Film & Television",
+      "task": "Spatial Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801610,
+      "qid": "537-3",
+      "duration": "medium",
+      "video_id": "Pf1hNFndi60",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801155,
+      "qid": "386-1",
+      "duration": "medium",
+      "video_id": "yU5kPoc7sL4",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802651,
+      "qid": "884-3",
+      "duration": "long",
+      "video_id": "0kRsiSdDFYg",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800386,
+      "qid": "129-3",
+      "duration": "short",
+      "video_id": "tNQo2GTbP6s",
+      "domain": "Film & Television",
+      "task": "Spatial Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802087,
+      "qid": "696-3",
+      "duration": "long",
+      "video_id": "I4yye8mUzWg",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800533,
+      "qid": "178-3",
+      "duration": "short",
+      "video_id": "IPevXMMEVQ0",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801626,
+      "qid": "543-1",
+      "duration": "medium",
+      "video_id": "MZEdnBcLcfg",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801979,
+      "qid": "660-3",
+      "duration": "long",
+      "video_id": "7MFKy7DJsCY",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802565,
+      "qid": "856-1",
+      "duration": "long",
+      "video_id": "3HEYqZgC4ko",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800165,
+      "qid": "056-1",
+      "duration": "short",
+      "video_id": "WmVLcj-XKnM",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801157,
+      "qid": "386-3",
+      "duration": "medium",
+      "video_id": "yU5kPoc7sL4",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801241,
+      "qid": "414-3",
+      "duration": "medium",
+      "video_id": "NrtwBO_nyFA",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802678,
+      "qid": "893-3",
+      "duration": "long",
+      "video_id": "WQn-c_4dVWs",
+      "domain": "Multilingual",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800305,
+      "qid": "102-3",
+      "duration": "short",
+      "video_id": "0IdYJGBmguM",
+      "domain": "Film & Television",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801828,
+      "qid": "610-2",
+      "duration": "long",
+      "video_id": "O7zcPvQDIMU",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800940,
+      "qid": "314-2",
+      "duration": "medium",
+      "video_id": "1pHkv4KUiFY",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800407,
+      "qid": "136-3",
+      "duration": "short",
+      "video_id": "LlajSKnbcGk",
+      "domain": "Sports Competition",
+      "task": "Spatial Perception",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801214,
+      "qid": "405-3",
+      "duration": "medium",
+      "video_id": "hjNX33W-99I",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800274,
+      "qid": "092-2",
+      "duration": "short",
+      "video_id": "3rTsETO3s9U",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801932,
+      "qid": "645-1",
+      "duration": "long",
+      "video_id": "c08Zzc0xepI",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802397,
+      "qid": "800-1",
+      "duration": "long",
+      "video_id": "Cb91B0wZYLE",
+      "domain": "Artistic Performance",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801728,
+      "qid": "577-1",
+      "duration": "medium",
+      "video_id": "VoJ-Ey6q8uM",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800675,
+      "qid": "226-1",
+      "duration": "short",
+      "video_id": "OQAf_rTw7n8",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801846,
+      "qid": "616-2",
+      "duration": "long",
+      "video_id": "aansXcMqnNk",
+      "domain": "Knowledge",
+      "task": "Spatial Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800575,
+      "qid": "192-3",
+      "duration": "short",
+      "video_id": "gTBRQaBRiSs",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801738,
+      "qid": "580-2",
+      "duration": "medium",
+      "video_id": "LVRcD_-ht3g",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802054,
+      "qid": "685-3",
+      "duration": "long",
+      "video_id": "nVtb2vNUOdU",
+      "domain": "Knowledge",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800304,
+      "qid": "102-2",
+      "duration": "short",
+      "video_id": "0IdYJGBmguM",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801293,
+      "qid": "432-1",
+      "duration": "medium",
+      "video_id": "OApAF--FqLA",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801955,
+      "qid": "652-3",
+      "duration": "long",
+      "video_id": "K0m4xAfTVwM",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801095,
+      "qid": "366-1",
+      "duration": "medium",
+      "video_id": "zOgYnntFl-k",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800959,
+      "qid": "320-3",
+      "duration": "medium",
+      "video_id": "z2APU5ob9Og",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        44,
+        44
+      ]
+    },
+    {
+      "id": 800546,
+      "qid": "183-1",
+      "duration": "short",
+      "video_id": "NjxJY7P-Qpo",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        28,
+        60
+      ]
+    },
+    {
+      "id": 800500,
+      "qid": "167-3",
+      "duration": "short",
+      "video_id": "913JhnW28U4",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802280,
+      "qid": "761-1",
+      "duration": "long",
+      "video_id": "UZhe_SVdXRc",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800119,
+      "qid": "040-3",
+      "duration": "short",
+      "video_id": "5ksVshqVuiM",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801398,
+      "qid": "467-1",
+      "duration": "medium",
+      "video_id": "vf3sPa2W0sA",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801954,
+      "qid": "652-2",
+      "duration": "long",
+      "video_id": "K0m4xAfTVwM",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802121,
+      "qid": "708-1",
+      "duration": "long",
+      "video_id": "xGcfBRkJSWQ",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        32,
+        80
+      ]
+    },
+    {
+      "id": 801277,
+      "qid": "426-3",
+      "duration": "medium",
+      "video_id": "vv6ATRPUjrI",
+      "domain": "Film & Television",
+      "task": "Spatial Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800636,
+      "qid": "213-1",
+      "duration": "short",
+      "video_id": "KEy2iCzpce4",
+      "domain": "Artistic Performance",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802204,
+      "qid": "735-3",
+      "duration": "long",
+      "video_id": "ot4P2G1MRLw",
+      "domain": "Sports Competition",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800296,
+      "qid": "099-3",
+      "duration": "short",
+      "video_id": "Ij-FYOrklFE",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801983,
+      "qid": "662-1",
+      "duration": "long",
+      "video_id": "oT1irsG3wE0",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800877,
+      "qid": "293-2",
+      "duration": "short",
+      "video_id": "PYZSjin_Pe8",
+      "domain": "Multilingual",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801699,
+      "qid": "567-2",
+      "duration": "medium",
+      "video_id": "sr284c-q8oY",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801434,
+      "qid": "479-1",
+      "duration": "medium",
+      "video_id": "hQYRDNl-lGI",
+      "domain": "Sports Competition",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802551,
+      "qid": "851-2",
+      "duration": "long",
+      "video_id": "Lo-ewzf-Q1k",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801136,
+      "qid": "379-3",
+      "duration": "medium",
+      "video_id": "BxrolAZXZFg",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801576,
+      "qid": "526-2",
+      "duration": "medium",
+      "video_id": "3EQzRz-V7uE",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800167,
+      "qid": "056-3",
+      "duration": "short",
+      "video_id": "WmVLcj-XKnM",
+      "domain": "Knowledge",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802505,
+      "qid": "836-1",
+      "duration": "long",
+      "video_id": "wTlERUE8LVw",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800188,
+      "qid": "063-3",
+      "duration": "short",
+      "video_id": "eTLMWnsStuk",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800941,
+      "qid": "314-3",
+      "duration": "medium",
+      "video_id": "1pHkv4KUiFY",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802418,
+      "qid": "807-1",
+      "duration": "long",
+      "video_id": "dLjOLXmu68M",
+      "domain": "Artistic Performance",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800667,
+      "qid": "223-2",
+      "duration": "short",
+      "video_id": "OCTekmo_szs",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802519,
+      "qid": "840-3",
+      "duration": "long",
+      "video_id": "y9Fne3oUwX4",
+      "domain": "Life Record",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801340,
+      "qid": "447-3",
+      "duration": "medium",
+      "video_id": "2NOcM1HoRRg",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800692,
+      "qid": "231-3",
+      "duration": "short",
+      "video_id": "KfTtpoIovuk",
+      "domain": "Life Record",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801637,
+      "qid": "546-3",
+      "duration": "medium",
+      "video_id": "x8zGsWuu-e0",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802195,
+      "qid": "732-3",
+      "duration": "long",
+      "video_id": "xvQOEdwAgj0",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800704,
+      "qid": "235-3",
+      "duration": "short",
+      "video_id": "kij9GXWdmik",
+      "domain": "Life Record",
+      "task": "Temporal Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801213,
+      "qid": "405-2",
+      "duration": "medium",
+      "video_id": "hjNX33W-99I",
+      "domain": "Film & Television",
+      "task": "Temporal Perception",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802161,
+      "qid": "721-2",
+      "duration": "long",
+      "video_id": "qd2ivr-5oEM",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800109,
+      "qid": "037-2",
+      "duration": "short",
+      "video_id": "EQ-67udZEeg",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800448,
+      "qid": "150-2",
+      "duration": "short",
+      "video_id": "Tn70NxIMk2Q",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801373,
+      "qid": "458-3",
+      "duration": "medium",
+      "video_id": "6ksaVHtfBG8",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800829,
+      "qid": "277-2",
+      "duration": "short",
+      "video_id": "H8fbAFOMTp4",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801160,
+      "qid": "387-3",
+      "duration": "medium",
+      "video_id": "Lyv_2usFQA0",
+      "domain": "Knowledge",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802518,
+      "qid": "840-2",
+      "duration": "long",
+      "video_id": "y9Fne3oUwX4",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802398,
+      "qid": "800-2",
+      "duration": "long",
+      "video_id": "Cb91B0wZYLE",
+      "domain": "Artistic Performance",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802617,
+      "qid": "873-2",
+      "duration": "long",
+      "video_id": "t23Zi0DBSiI",
+      "domain": "Life Record",
+      "task": "Spatial Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802128,
+      "qid": "710-2",
+      "duration": "long",
+      "video_id": "IPqb_oDlGBU",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800990,
+      "qid": "331-1",
+      "duration": "medium",
+      "video_id": "t6V9i8fFADI",
+      "domain": "Knowledge",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800069,
+      "qid": "024-1",
+      "duration": "short",
+      "video_id": "jkNxmTrrZSk",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800405,
+      "qid": "136-1",
+      "duration": "short",
+      "video_id": "LlajSKnbcGk",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801230,
+      "qid": "411-1",
+      "duration": "medium",
+      "video_id": "K759eXmaMTY",
+      "domain": "Film & Television",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800828,
+      "qid": "277-1",
+      "duration": "short",
+      "video_id": "H8fbAFOMTp4",
+      "domain": "Life Record",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802638,
+      "qid": "880-2",
+      "duration": "long",
+      "video_id": "eZ2Rt2DVGdU",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802102,
+      "qid": "701-3",
+      "duration": "long",
+      "video_id": "-dfvdKf-KR0",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800081,
+      "qid": "028-1",
+      "duration": "short",
+      "video_id": "TVkck1ACKDQ",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800944,
+      "qid": "315-3",
+      "duration": "medium",
+      "video_id": "B2zhLYz4pYo",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801376,
+      "qid": "459-3",
+      "duration": "medium",
+      "video_id": "bOUSkh5PInA",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802552,
+      "qid": "851-3",
+      "duration": "long",
+      "video_id": "Lo-ewzf-Q1k",
+      "domain": "Life Record",
+      "task": "Spatial Perception",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800606,
+      "qid": "203-1",
+      "duration": "short",
+      "video_id": "mD_7mhnPS_Y",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801720,
+      "qid": "574-2",
+      "duration": "medium",
+      "video_id": "BVJGvKaFG7U",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801229,
+      "qid": "410-3",
+      "duration": "medium",
+      "video_id": "uC9qU3X1JgM",
+      "domain": "Film & Television",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800710,
+      "qid": "237-3",
+      "duration": "short",
+      "video_id": "YZ11C-U7S8I",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802555,
+      "qid": "852-3",
+      "duration": "long",
+      "video_id": "eno3UMEMQJI",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801505,
+      "qid": "502-3",
+      "duration": "medium",
+      "video_id": "XoaWHHNiw1w",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801060,
+      "qid": "354-2",
+      "duration": "medium",
+      "video_id": "HooZ84rpovQ",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801845,
+      "qid": "616-1",
+      "duration": "long",
+      "video_id": "aansXcMqnNk",
+      "domain": "Knowledge",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802248,
+      "qid": "750-2",
+      "duration": "long",
+      "video_id": "sxrx7oCrb3A",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800637,
+      "qid": "213-2",
+      "duration": "short",
+      "video_id": "KEy2iCzpce4",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800414,
+      "qid": "139-1",
+      "duration": "short",
+      "video_id": "80p80ynsZ78",
+      "domain": "Sports Competition",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801338,
+      "qid": "447-1",
+      "duration": "medium",
+      "video_id": "2NOcM1HoRRg",
+      "domain": "Sports Competition",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801862,
+      "qid": "621-3",
+      "duration": "long",
+      "video_id": "5LU_XY0z2ZY",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801827,
+      "qid": "610-1",
+      "duration": "long",
+      "video_id": "O7zcPvQDIMU",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800295,
+      "qid": "099-2",
+      "duration": "short",
+      "video_id": "Ij-FYOrklFE",
+      "domain": "Film & Television",
+      "task": "Spatial Perception",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801001,
+      "qid": "334-3",
+      "duration": "medium",
+      "video_id": "257wV-AbKaE",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800676,
+      "qid": "226-2",
+      "duration": "short",
+      "video_id": "OQAf_rTw7n8",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800110,
+      "qid": "037-3",
+      "duration": "short",
+      "video_id": "EQ-67udZEeg",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801346,
+      "qid": "449-3",
+      "duration": "medium",
+      "video_id": "uKIk-QbbcO8",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800979,
+      "qid": "327-2",
+      "duration": "medium",
+      "video_id": "iPi-QNYgAa4",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801940,
+      "qid": "647-3",
+      "duration": "long",
+      "video_id": "0w4OTD4L0GQ",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802391,
+      "qid": "798-1",
+      "duration": "long",
+      "video_id": "k2FIFQIYBvA",
+      "domain": "Artistic Performance",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800471,
+      "qid": "158-1",
+      "duration": "short",
+      "video_id": "uJFbOrNrL3w",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802086,
+      "qid": "696-2",
+      "duration": "long",
+      "video_id": "I4yye8mUzWg",
+      "domain": "Film & Television",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800531,
+      "qid": "178-1",
+      "duration": "short",
+      "video_id": "IPevXMMEVQ0",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800378,
+      "qid": "127-1",
+      "duration": "short",
+      "video_id": "YlAefotZNAc",
+      "domain": "Film & Television",
+      "task": "Attribute Perception",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801598,
+      "qid": "533-3",
+      "duration": "medium",
+      "video_id": "5xi1iD4fkhc",
+      "domain": "Life Record",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802124,
+      "qid": "709-1",
+      "duration": "long",
+      "video_id": "XRQ2L8BaI1A",
+      "domain": "Film & Television",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801339,
+      "qid": "447-2",
+      "duration": "medium",
+      "video_id": "2NOcM1HoRRg",
+      "domain": "Sports Competition",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802567,
+      "qid": "856-3",
+      "duration": "long",
+      "video_id": "3HEYqZgC4ko",
+      "domain": "Life Record",
+      "task": "Temporal Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801042,
+      "qid": "348-2",
+      "duration": "medium",
+      "video_id": "HLxvq_M4218",
+      "domain": "Knowledge",
+      "task": "Information Synopsis",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801921,
+      "qid": "641-2",
+      "duration": "long",
+      "video_id": "rD5oDjk3IOU",
+      "domain": "Knowledge",
+      "task": "Temporal Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800761,
+      "qid": "254-3",
+      "duration": "short",
+      "video_id": "lk2ics_YImU",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800166,
+      "qid": "056-2",
+      "duration": "short",
+      "video_id": "WmVLcj-XKnM",
+      "domain": "Knowledge",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800980,
+      "qid": "327-3",
+      "duration": "medium",
+      "video_id": "iPi-QNYgAa4",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800857,
+      "qid": "286-3",
+      "duration": "short",
+      "video_id": "5kmnEgBSCfg",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801336,
+      "qid": "446-2",
+      "duration": "medium",
+      "video_id": "ACvLYz9nHvg",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802428,
+      "qid": "810-2",
+      "duration": "long",
+      "video_id": "N62mrplIygc",
+      "domain": "Artistic Performance",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801041,
+      "qid": "348-1",
+      "duration": "medium",
+      "video_id": "HLxvq_M4218",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801984,
+      "qid": "662-2",
+      "duration": "long",
+      "video_id": "oT1irsG3wE0",
+      "domain": "Knowledge",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800893,
+      "qid": "298-3",
+      "duration": "short",
+      "video_id": "4ZK-m01XSQ8",
+      "domain": "Multilingual",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800395,
+      "qid": "132-3",
+      "duration": "short",
+      "video_id": "4V6G0qYVoBg",
+      "domain": "Sports Competition",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 801729,
+      "qid": "577-2",
+      "duration": "medium",
+      "video_id": "VoJ-Ey6q8uM",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801721,
+      "qid": "574-3",
+      "duration": "medium",
+      "video_id": "BVJGvKaFG7U",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802148,
+      "qid": "717-1",
+      "duration": "long",
+      "video_id": "068rdc75mHM",
+      "domain": "Film & Television",
+      "task": "Information Synopsis",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800573,
+      "qid": "192-1",
+      "duration": "short",
+      "video_id": "gTBRQaBRiSs",
+      "domain": "Artistic Performance",
+      "task": "Counting Problem",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801819,
+      "qid": "607-2",
+      "duration": "long",
+      "video_id": "zxKPjD8urG4",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800020,
+      "qid": "007-3",
+      "duration": "short",
+      "video_id": "0ay2Qy3wBe8",
+      "domain": "Knowledge",
+      "task": "OCR Problems",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801739,
+      "qid": "580-3",
+      "duration": "medium",
+      "video_id": "LVRcD_-ht3g",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801719,
+      "qid": "574-1",
+      "duration": "medium",
+      "video_id": "BVJGvKaFG7U",
+      "domain": "Life Record",
+      "task": "Object Recognition",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802554,
+      "qid": "852-2",
+      "duration": "long",
+      "video_id": "eno3UMEMQJI",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800759,
+      "qid": "254-1",
+      "duration": "short",
+      "video_id": "lk2ics_YImU",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802484,
+      "qid": "829-1",
+      "duration": "long",
+      "video_id": "h5Jx12SYKzk",
+      "domain": "Life Record",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802085,
+      "qid": "696-1",
+      "duration": "long",
+      "video_id": "I4yye8mUzWg",
+      "domain": "Film & Television",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801731,
+      "qid": "578-1",
+      "duration": "medium",
+      "video_id": "l73rmrLTHQc",
+      "domain": "Life Record",
+      "task": "Action Recognition",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801416,
+      "qid": "473-1",
+      "duration": "medium",
+      "video_id": "G-mmtUxSt5k",
+      "domain": "Sports Competition",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 802223,
+      "qid": "742-1",
+      "duration": "long",
+      "video_id": "cy40DIzOUow",
+      "domain": "Sports Competition",
+      "task": "Object Reasoning",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800541,
+      "qid": "181-2",
+      "duration": "short",
+      "video_id": "8np5YKYx3sU",
+      "domain": "Artistic Performance",
+      "task": "Attribute Perception",
+      "fold": 8,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 800677,
+      "qid": "226-3",
+      "duration": "short",
+      "video_id": "OQAf_rTw7n8",
+      "domain": "Life Record",
+      "task": "Spatial Perception",
+      "fold": 9,
+      "cohort": "previous48",
+      "order": [
+        "B",
+        "D"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800561,
+      "qid": "188-1",
+      "duration": "short",
+      "video_id": "XK6ApJHa59I",
+      "domain": "Artistic Performance",
+      "task": "Object Recognition",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801096,
+      "qid": "366-2",
+      "duration": "medium",
+      "video_id": "zOgYnntFl-k",
+      "domain": "Knowledge",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801986,
+      "qid": "663-1",
+      "duration": "long",
+      "video_id": "eqJPDJr_irE",
+      "domain": "Knowledge",
+      "task": "Action Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 800108,
+      "qid": "037-1",
+      "duration": "short",
+      "video_id": "EQ-67udZEeg",
+      "domain": "Knowledge",
+      "task": "OCR Problems",
+      "fold": 8,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    },
+    {
+      "id": 801212,
+      "qid": "405-1",
+      "duration": "medium",
+      "video_id": "hjNX33W-99I",
+      "domain": "Film & Television",
+      "task": "Object Reasoning",
+      "fold": 8,
+      "cohort": "other_questions_same_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        30,
+        54
+      ]
+    },
+    {
+      "id": 802485,
+      "qid": "829-2",
+      "duration": "long",
+      "video_id": "h5Jx12SYKzk",
+      "domain": "Life Record",
+      "task": "Counting Problem",
+      "fold": 9,
+      "cohort": "new_video",
+      "order": [
+        "D",
+        "B"
+      ],
+      "grid": [
+        16,
+        40,
+        72
+      ]
+    }
+  ],
+  "warm_ids": [
+    800000,
+    800123
+  ],
+  "grid_warm_ids": [
+    800000,
+    800123,
+    800957,
+    800547,
+    802123
+  ],
+  "split_sha256": "2f2acde1d3c6386571037db7247f7563bac8dd53216c968928b73ffc9899d186",
+  "previous_design_sha256": "1d2214dd0811ee6a550fdfbf75efe5620c5a3ffc6dde5470b0d976e35067040f",
+  "fold_sha256": "0652b827027f54af2ed434d8078e14baa0d325131b6aecb64f91117c6ce9b504",
+  "selection": "All 3 questions on each of 180 videos in Video-MME folds 8 and 9, no filtering on outcomes. 540 total, 396 from 132 videos outside the 48-question pilot. Folds prebalanced on duration, domain and earlier native/risk8 outcomes. Prior full evaluation covered the corpus.",
+  "model": "Qwen3-VL-8B-Instruct BF16 SDPA, 32 frames, no subtitles, batch 1. Full ViT and L1-3, same 3,136 through layer 24. Original L3 score computed but no branch switching. B keeps 1,568 anchors and D only text in the final 12 layers.",
+  "timing": "Each B/D request independently timed from host RGB to decoded answer including processor, H2D, full ViT, prompt packing, prefill, selection, final narrowing, greedy generation up to 8 tokens. Excludes video file read/decode, loading, graph capture, warmup, audits. First token includes greedy argmax and device-to-host item().",
+  "arms": [
+    "B",
+    "D"
+  ],
+  "schedules": {
+    "B": [
+      3136,
+      1568
+    ],
+    "D": [
+      3136,
+      0
+    ]
+  },
+  "bands": [
+    [
+      4,
+      24
+    ],
+    [
+      25,
+      36
+    ]
+  ],
+  "primary": "D vs B paired accuracy, prefill, TTFT, end to end and P95; bootstrap by video in each duration/fold cell. Also report new videos alone. No new policies.",
+  "hashes": {
+    "paired_bd540_20261217/sampling.py": "9809b6762e5372148b87b7f4be07b60fc9049da1b24d8982fe551ba9dfe14f0e",
+    "paired_bd540_20261217/schedules.py": "018d106f38d0c2df6258e8fc6cb3e59dd4ecc4a67ee25b06980da4ac67dac0f1",
+    "paired_bd540_20261217/experiment.py": "82f8bf595e5ed8ba5340444ca875479a3bef95aa3732c58c70f8a6d90bea6e48",
+    "paired_de48_20261217/schedules.py": "242e643c168d1b70594e6815e10e8a84b000fc863768713756b48b834806ccac",
+    "uniform_baseline_20261217/uniform.py": "35a8bb1f7fe38b8bfae36ee9c35f5f94c428025f87fd25fe4f4327661ff210de",
+    "early_20261217/execution.py": "dbeec2a3506d5a160f520e6804b70900d2e6705aa440cd7adc79486d0a1e6096",
+    "early_20261217/run.py": "c1e4d5fdd971d4b4464d187fe1162a87d5d19f822b4fe1faa2e263838dffa0d0",
+    "early_20261217/probe3.npz": "4c4600528ba43767438c791bb5b949a264f6c332175806cd21d9ac8886f7c91f",
+    "early_20261217/plan.json": "c43345587a8ae481d15abe1ed0d8a378fd86418bc2efe96a5e386fa7cf5a7c0e",
+    "risk8.py": "4b6eb8ce03b9e73ae6399d26ee1b880e4788007b560bf5c5d8974792373c69e8"
+  }
+}

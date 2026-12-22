@@ -7,6 +7,7 @@ models/
 logs/
 *.jsonl
 *.npz
+!gb10/assets/probe3.npz
 *.npy
 *.gz
 *.zip
@@ -44,3 +45,9 @@ build/
 .DS_Store
 .vscode/
 .idea/
+# Reproduction outputs can also be redirected outside outputs/.
+measure/
+*.parquet
+rgb_cache/
+rgb_records/
+src_videos/
